@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(to bottom, royalblue, transparent);
+    width: 500px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#login {
+    animation-name: frj;
+    animation-duration: 8.5s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+}
+
+@keyframes frj {
+    
+
+    5% {
+        border: 4px solid LightPink;
+    }
+
+    10% {
+        border: 4px solid Green;
+    }
+
+    15% {
+        border: 4px solid Lavender;
+    }
+
+    20% {
+        border: 4px solid LemonChiffon;
+    }
+
+    25% {
+        border: 4px solid SkyBlue;
+    }
+
+    30% {
+        border: 4px solid rosybrown;
+    }
+
+    35% {
+        border: 4px solid tan;
+    }
+
+    40% {
+        border: 4px solid OliveDrab;
+    }
+
+    45% {
+        border: 4px solid Gray;
+    }
+
+    50% {
+        border: 4px solid ForestGreen;
+    }
+
+    55% {
+        border: 4px solid Coral;
+    }
+
+    60% {
+        border: 4px solid goldenrod;
+    }
+
+    65% {
+        border: 4px solid orange;
+    }
+
+    70% {
+        border: 4px solid Turquoise;
+    }
+
+    75% {
+        border: 4px solid blue;
+    }
+
+    80% {
+        border: 4px solid Goldenrod;
+    }
+
+    85% {
+        border: 4px solid Fuchsia;
+    }
+
+    90% {
+        border: 4px solid Crimson;
+    }
+
+    
+}
+
+#login {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    background-color: #5555554f;
+    border-radius: 30px;
+    font-family: arial;
+    color: #fff;
+}
+
+h1 {
+    text-align: center;
+    position: relative;
+    top: 10px;
+}
+
+.input {
+    width: 300px;
+    height: 40px;
+    position: relative;
+    left: 30px;
+    top: 20px;
+    margin: 10px 0px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #fff;
+    direction:rtl ;
+    padding-right: 20px;
+    padding-left: 20px;
+    color: #fff;
+    font-size: 16px;
+
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out;
+}
+
+.input::placeholder {
+        color: #fff;
+        text-align: right;
+    }
+
+.input:hover {
+    border: none;
+    border-bottom: 2px solid #fff;
+    width: 340px;
+    position: relative;
+    left: 10px;
+}
+
+.input:focus {
+    outline: none;
+    border: 2px solid #fff;
+    border-radius: 30px;
+}
+
+
+label {
+    display: inline;
+    margin-left: 30px;
+    position: absolute;
+    top: 220px;
+    color: rgb(33, 56, 127);
+    font-size: 17px;
+    font-weight: 400;
+    input {
+        width: 17px;
+        height: 17px;
+    }
+}
+
+span {
+    display: block;
+    position: absolute;
+    left: 220px;
+    top: 220px;
+    font-size: 17px;
+    font-weight: 400;
+
+    a {
+        color: rgb(33, 56, 127);
+    }
+}
+
+button {
+    width: 340px;
+    height: 45px;
+    position: absolute;
+    bottom: 80px;
+    left: 30px;
+    font-size: 17px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    color: rgb(33, 56, 127);
+}
+
+p {
+    width: 187px;
+    position: absolute;
+    bottom: 10px;
+    left: 106.5px;
+
+    a {
+        color: rgb(33, 56, 127);
+    }
+}
